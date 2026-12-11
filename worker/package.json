@@ -16,7 +16,7 @@
     "@polka/send-type": "0.5.2",
     "canvas": "^3.2.0",
     "kotoba-node-common": "file:../node-common",
-    "mongoose": "^8.24.10",
+    "mongoose": "^9.13.4",
     "node-fetch": "^2.6.7",
     "polka": "0.5.2",
     "render-furigana": "^2.1.0",
